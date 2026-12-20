@@ -6,12 +6,7 @@
 
 <img src="https://skillicons.dev/icons?i=html,css,javascript" />
 
-<h2> Tools </h2>
-
-<img src="https://skillicons.dev/icons?i=git,vscode" />
-
 [Formspree](https://formspree.io/) – form handling service for the contact form
-
 
 <h2> Preview </h2>
 
